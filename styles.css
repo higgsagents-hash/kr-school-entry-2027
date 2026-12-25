@@ -224,7 +224,22 @@ button {
 }
 .pack-card h3 { font-size: 0.9rem; margin: 0 0 4px; }
 .pack-card p { margin: 0; font-size: 0.79rem; color: var(--muted); }
-.pack-sub { margin-top: 6px !important; color: var(--text) !important; }
+.pack-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 9px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.pack-btn:hover { opacity: 0.92; }
+.pack-sub { margin-top: 7px !important; color: var(--text) !important; font-size: 0.74rem !important; }
 
 .content-col { display: flex; flex-direction: column; gap: 14px; }
 
