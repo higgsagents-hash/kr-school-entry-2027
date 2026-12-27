@@ -222,7 +222,12 @@ button {
   border-radius: 999px;
   margin-bottom: 5px;
 }
-.pack-card h3 { font-size: 0.9rem; margin: 0 0 4px; }
+.pack-card h3 { font-size: 0.9rem; margin: 0 0 6px; }
+.pack-preview-link { display: block; margin-bottom: 8px; border-radius: 8px; overflow: hidden; border: 1px solid #cce8d6; background: #fff; }
+.pack-preview-img { display: block; width: 100%; height: auto; }
+.pack-preview-link:hover { opacity: 0.93; }
+.pack-store-link { color: var(--primary); font-weight: 700; text-decoration: none; }
+.pack-store-link:hover { text-decoration: underline; }
 .pack-card p { margin: 0; font-size: 0.79rem; color: var(--muted); }
 .pack-btn {
   display: inline-flex;
